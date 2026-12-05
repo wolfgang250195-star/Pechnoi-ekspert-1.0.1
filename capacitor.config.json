@@ -1,0 +1,6 @@
+{
+  "appId": "ru.pechnoiexpert.app",
+  "appName": "Печной эксперт",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
